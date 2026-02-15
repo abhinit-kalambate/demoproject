@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/")
 def read_root():
-    return {"message": "Hello from AWS CI/CD Pipeline 🚀"}
+    return {"message": "CI/CD Pipeline Trigger Test  🚀"}
 
 @app.get("/health")
 def health_check():
