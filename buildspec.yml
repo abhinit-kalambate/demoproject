@@ -6,12 +6,12 @@ phases:
       docker: 20
   pre_build:
     commands:
-      - echo Logging in to Amazon ECR...
+      - echo Logging in...
+      - echo Build started on `date`
   build:
     commands:
-      - echo Build started on `date`
+      - echo Building Docker image...
       - docker build -t myapp .
-      - echo Docker image built successfully
   post_build:
     commands:
       - echo Build completed on `date`
